@@ -56,7 +56,6 @@ export default function App() {
       <Wordmark />
       <div className="tg">
         <p>ARCHITECT &nbsp;&nbsp; INTERIOR &nbsp;&nbsp; PLANNER</p>
-        <b>We also provide turnkey solution</b>
       </div>
       <main id="v" className={out ? "out" : ""} style={{ "--base": view.base }}>
         {view.hash && <Page key={view.hash} k={k} s={s} delay={view.delay} />}

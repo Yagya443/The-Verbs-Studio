@@ -1,4 +1,4 @@
-# the VERBS studio — React + Vite
+# the SAMPLE studio — React + Vite
 
 ## Run
     npm install

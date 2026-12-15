@@ -1,12 +1,11 @@
 export const IMG = import.meta.env.BASE_URL + "images/";
 
-// ===== EDIT YOUR CONTENT HERE =====
 export const C={
- name:["the VERBS ","studio"],email:"hello@yourstudio.com",
+ name:["The Sample ","Studio"],email:"hello@yourstudio.com",
  clocks:[["BCN","Europe/Madrid"],["BUE","America/Argentina/Buenos_Aires"]],
  home:["home/01.jpg","home/02.jpg","home/03.jpg","home/04.jpg","home/05.jpg","home/06.jpg","home/07.jpg","home/08.jpg"],
  about:{text:["We are a team of architects based in Barcelona with over 15 years of experience in Architecture, Interior & Product Design.","We've collaborated with teams & professionals from around the world.","We blend our vision + artistic sensitivity + technical skills with the goal of telling stories through our Projects."],
-  team:[["Name Surname","Cofounder - Head Architect"],["Name Surname","Cofounder - Head Architect"],["Name Surname","Creative Director"],["Name Surname","Junior Architect"],["Name Surname","Architect BIM Manager"],["Name Surname","Architect & ID"]],
+  team:[["Name Surname","Cofounder - Head Architect"],["Name Surname","Cofounder - Head Architect"],["Name Surname","Creative Director"]],
   imgs:["about/01.jpg","about/02.jpg","about/03.jpg","about/04.jpg","about/05.jpg"]},
  projects:[
   {s:"interior-1",n:"Interior 1",m:["Location","Residential","Studio","2022"],cover:"projects/interior-1/cover.jpg",d:"A low residential complex set between dunes and pampas grass.",imgs:["01.jpg","02.jpg","03.jpg"]},

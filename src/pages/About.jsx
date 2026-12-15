@@ -36,7 +36,7 @@ export default function About({ delay }) {
       {["Architect", "Interior", "Planner"].map((s, i) => (
         <div key={s} {...e("sv")}><i>0{i + 1}</i>{s}</div>
       ))}
-      <p {...e("tk")}>We also provide turnkey solution →</p>
+      <p {...e("tk")}></p>
       <div {...e("st")}>
         <div><b>15+</b><span>Years</span></div>
         <div><b>3</b><span>Disciplines</span></div>

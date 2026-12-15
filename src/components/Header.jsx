@@ -12,8 +12,8 @@ export default function Header({ k }) {
     <>
       <a className="lg" href="#/" aria-label="Home">
         <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="#d4ad14" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
-          <circle cx="20" cy="20" r="17" />
-          <path d="M13 12l14 3M28 13l-3 14M27 28l-14-3M12 27l3-14" />
+          {/* <circle cx="20" cy="20" r="17" /> */}
+          {/* <path d="M13 12l14 3M28 13l-3 14M27 28l-14-3M12 27l3-14" /> */}
         </svg>
       </a>
       <nav id="nav" aria-label="Main">
