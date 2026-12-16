@@ -116,8 +116,12 @@ body[data-p='careers'] .wm {
 }
 body[data-p='projects'] .wm,
 body[data-p='objects'] .wm {
-  top: calc(100% - 98px);
-  font-size: clamp(30px, 4.2vw, 60px);
+  top: calc(100% - 52px);
+  font-size: clamp(26px, 3.4vw, 46px);
+}
+body[data-p='projects'] .cp,
+body[data-p='objects'] .cp {
+  bottom: 10px;
 }
 .ck {
   position: fixed;
